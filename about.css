@@ -1,0 +1,209 @@
+/* About Layout */
+.about_info {
+    padding: 20px 40px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 50px;
+}
+
+.about_info .container {
+    width: 500px;
+    min-width: 500px;
+    flex-shrink: 0;
+}
+
+.img_section {
+    width: 100%;
+}
+
+.about_img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+.about_data {
+    flex: 1;
+    min-width: 300px;
+    max-width: 700px;
+    line-height: 2;
+}
+
+/* Policy Cards */
+.policy_card {
+    background-image: url(../channel-logo/Policy.jpg);
+    width: 300px;
+    height: 40vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    cursor: pointer;
+}
+
+.vision {
+    background-image: url(../channel-logo/vision.jpg);
+    width: 300px;
+    height: 40vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    cursor: pointer;
+}
+
+.terms_card {
+    background-image: url(../channel-logo/terms.jpg);
+    width: 300px;
+    height: 40vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    cursor: pointer;
+}
+
+.poli_heading {
+    font-size: 15px;
+    color: white;
+    font-weight: 500;
+    text-align: center;
+    padding: 20px 30px;
+    transform: 1s ease-in-out;
+    transition: 0.7s ease-in-out;
+    opacity: 0;
+}
+
+.poli_heading:hover {
+    background: rgba(0, 0, 0, 0.7);
+    opacity: 1;
+    transform: translatex(3px, ease-in-out);
+}
+
+.poli_container {
+    padding: 20px 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.poli_container h2 {
+    font-size: 25px;
+    font-weight: 600;
+    color: #223142;
+    text-align: center;
+}
+
+/* Author Section */
+.main_autho_cont {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 20px 0;
+    flex-wrap: wrap;
+}
+
+.author_info {
+    padding: 10px 40px;
+}
+
+.author_img {
+    width: 300px;
+    flex-shrink: 0;
+}
+
+.author_img img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.author_data,
+.author2_data {
+    max-width: 700px;
+    line-height: 2;
+    background-color: #89d6fb;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    .author_img {
+        width: 200px;
+        max-height: 300px;
+        flex-shrink: 0;
+    }
+
+    .author_img img {
+        width: 100%;
+        object-fit: contain;
+    }
+
+    .author_data,
+    .author2_data {
+        max-width: 400px;
+        line-height: 2;
+        background-color: #89d6fb;
+        padding: 10px 10px;
+        border-radius: 5px;
+    }
+
+    .about_info {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .about_info .container {
+        width: 100%;
+        min-width: unset;
+    }
+
+    .img_section {
+        width: 100%;
+        min-width: unset;
+    }
+
+    .about_data {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .poli_container {
+        padding: 20px 30px;
+        gap: 30px;
+        justify-content: space-evenly;
+    }
+
+    .policy_card {
+        width: 200px;
+        cursor: pointer;
+    }
+
+    .vision {
+        width: 200px;
+        height: 40vh;
+        cursor: pointer;
+    }
+
+    .terms_card {
+        width: 200px;
+        height: 40vh;
+        background-size: cover;
+        cursor: pointer;
+    }
+}

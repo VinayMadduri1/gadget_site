@@ -1,0 +1,136 @@
+/* Contact Hero uses .shop_banner from shop.css */
+
+/* Contact Intro */
+.contact_section {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-color: lightblue;
+    gap: 90px;
+    padding: 30px 50px;
+    flex-shrink: 0;
+}
+
+.cs_info {
+    line-height: 2;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: "Roboto", sans-serif;
+    color: white;
+}
+
+.cs_container {
+    max-width: 500px;
+    background-color: #223142;
+    padding: 20px 30px;
+    border-radius: 10px;
+}
+
+.mapping {
+    flex-shrink: 0;
+}
+
+/* Contact Form */
+.contact_form {
+    width: 100%;
+    padding: 20px 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.cf_container {
+    width: 500px;
+    max-width: 500px;
+    background-color: #89d6fb;
+    padding: 20px 30px;
+    border-radius: 20px;
+}
+
+.cf_container h2 {
+    text-align: center;
+}
+
+.cf_container form input,
+.cf_container form textarea {
+    display: block;
+    line-height: 2;
+    width: 100%;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.cf_container form button {
+    padding: 10px 20px;
+    background-color: #f0b634;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.7s ease-in-out;
+}
+
+.cf_container form button:hover {
+    background-color: #223142;
+}
+
+.customer_support {
+    width: 500px;
+    max-width: 500px;
+    vertical-align: top;
+    line-height: 2;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: "Roboto", sans-serif;
+}
+
+@media (max-width: 768px) {
+    .contact_section {
+        flex-direction: column;
+        padding: 20px 30px;
+        gap: 30px;
+    }
+
+    .mapping iframe {
+        width: 100%;
+    }
+
+    .cs_container,
+    .cf_container,
+    .customer_support {
+        width: 100%;
+        max-width: unset;
+    }
+}
+
+@media (max-width: 500px) {
+    .contact_section {
+        flex-direction: column;
+        padding: 20px 30px;
+        gap: 30px;
+    }
+
+    .mapping iframe {
+        width: 100%;
+    }
+
+    .contact_form {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .cs_container,
+    .cf_container,
+    .customer_support {
+        width: 100%;
+        max-width: unset;
+    }
+}
